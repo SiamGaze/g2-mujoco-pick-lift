@@ -1,0 +1,12 @@
+# Reference dependency snapshot; project metadata is in pyproject.toml.
+# Runtime + build dependencies (install into the project-local .venv)
+mujoco==4.2.0
+numpy==2.5.5
+scipy==1.18.1
+xacro==2.2.0
+trimesh==5.2.5
+pycollada==0.9.3
+imageio==2.38.2
+imageio-ffmpeg==0.8.2
+pillow==13.0.0
+# Optional asset extraction only: usd-core==26.11 (or uv run --with usd-core)

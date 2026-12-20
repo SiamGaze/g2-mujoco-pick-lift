@@ -1,0 +1,548 @@
+{
+  "sections": [
+    "/World/RetainedBay/RichnessPreview",
+    "/World/RetainedBay/VisualAccents",
+    "/World/RetainedBay/UpgradeStock",
+    "/World/RetainedBay/Labels"
+  ],
+  "groups": [
+    {
+      "group": "extra_000",
+      "obj": "extra_000.obj",
+      "material": "extra_000",
+      "source_material": "/World/RetainedBay/Labels/assembly_bench_a/Materials/Identity",
+      "section": "labels",
+      "rgba": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "texture": "extra_tex_000",
+      "triangles": 2,
+      "vertices": 6
+    },
+    {
+      "group": "extra_001",
+      "obj": "extra_001.obj",
+      "material": "extra_001",
+      "source_material": "/World/RetainedBay/Labels/assembly_bench_b/Materials/Identity",
+      "section": "labels",
+      "rgba": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "texture": "extra_tex_001",
+      "triangles": 2,
+      "vertices": 6
+    },
+    {
+      "group": "extra_002",
+      "obj": "extra_002.obj",
+      "material": "extra_002",
+      "source_material": "/World/RetainedBay/Labels/kit_box_1/Materials/Identity",
+      "section": "labels",
+      "rgba": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "texture": "extra_tex_002",
+      "triangles": 2,
+      "vertices": 6
+    },
+    {
+      "group": "extra_003",
+      "obj": "extra_003.obj",
+      "material": "extra_003",
+      "source_material": "/World/RetainedBay/Labels/kit_box_2/Materials/Identity",
+      "section": "labels",
+      "rgba": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "texture": "extra_tex_003",
+      "triangles": 2,
+      "vertices": 6
+    },
+    {
+      "group": "extra_004",
+      "obj": "extra_004.obj",
+      "material": "extra_004",
+      "source_material": "/World/RetainedBay/Labels/kit_box_3/Materials/Identity",
+      "section": "labels",
+      "rgba": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "texture": "extra_tex_004",
+      "triangles": 2,
+      "vertices": 6
+    },
+    {
+      "group": "extra_005",
+      "obj": "extra_005.obj",
+      "material": "extra_005",
+      "source_material": "/World/RetainedBay/Labels/kit_box_4/Materials/Identity",
+      "section": "labels",
+      "rgba": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "texture": "extra_tex_005",
+      "triangles": 2,
+      "vertices": 6
+    },
+    {
+      "group": "extra_006",
+      "obj": "extra_006.obj",
+      "material": "extra_006",
+      "source_material": "/World/RetainedBay/Labels/kit_box_5/Materials/Identity",
+      "section": "labels",
+      "rgba": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "texture": "extra_tex_006",
+      "triangles": 2,
+      "vertices": 6
+    },
+    {
+      "group": "extra_007",
+      "obj": "extra_007.obj",
+      "material": "extra_007",
+      "source_material": "/World/RetainedBay/Labels/kit_box_6/Materials/Identity",
+      "section": "labels",
+      "rgba": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "texture": "extra_tex_007",
+      "triangles": 2,
+      "vertices": 6
+    },
+    {
+      "group": "extra_008",
+      "obj": "extra_008.obj",
+      "material": "extra_008",
+      "source_material": "/World/RetainedBay/Labels/kit_box_7/Materials/Identity",
+      "section": "labels",
+      "rgba": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "texture": "extra_tex_008",
+      "triangles": 2,
+      "vertices": 6
+    },
+    {
+      "group": "extra_009",
+      "obj": "extra_009.obj",
+      "material": "extra_009",
+      "source_material": "/World/RetainedBay/Labels/kit_box_8/Materials/Identity",
+      "section": "labels",
+      "rgba": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "texture": "extra_tex_009",
+      "triangles": 2,
+      "vertices": 6
+    },
+    {
+      "group": "extra_010",
+      "obj": "extra_010.obj",
+      "material": "extra_010",
+      "source_material": "/World/RetainedBay/Labels/empty_box_1/Materials/Identity",
+      "section": "labels",
+      "rgba": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "texture": "extra_tex_010",
+      "triangles": 2,
+      "vertices": 6
+    },
+    {
+      "group": "extra_011",
+      "obj": "extra_011.obj",
+      "material": "extra_011",
+      "source_material": "/World/RetainedBay/Labels/empty_box_2/Materials/Identity",
+      "section": "labels",
+      "rgba": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "texture": "extra_tex_011",
+      "triangles": 2,
+      "vertices": 6
+    },
+    {
+      "group": "extra_012",
+      "obj": "extra_012.obj",
+      "material": "extra_012",
+      "source_material": "/World/RetainedBay/Labels/uncertain_box/Materials/Identity",
+      "section": "labels",
+      "rgba": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "texture": "extra_tex_012",
+      "triangles": 2,
+      "vertices": 6
+    },
+    {
+      "group": "extra_013",
+      "obj": "extra_013.obj",
+      "material": "extra_013",
+      "source_material": "/World/RetainedBay/RichnessPreview/rrmzvc/Model/Looks/toolbox_rrmzvc_base_link",
+      "section": "richness",
+      "rgba": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "texture": "extra_tex_013",
+      "triangles": 4668,
+      "vertices": 14004
+    },
+    {
+      "group": "extra_014",
+      "obj": "extra_014.obj",
+      "material": "extra_014",
+      "source_material": "/World/RetainedBay/RichnessPreview/bbzlel/Model/Looks/hammer_bbzlel_base_link",
+      "section": "richness",
+      "rgba": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "texture": "extra_tex_014",
+      "triangles": 7836,
+      "vertices": 23508
+    },
+    {
+      "group": "extra_015",
+      "obj": "extra_015.obj",
+      "material": "extra_015",
+      "source_material": "/World/RetainedBay/RichnessPreview/irtslw/Model/Looks/screwdriver_irtslw_base_link",
+      "section": "richness",
+      "rgba": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "texture": "extra_tex_015",
+      "triangles": 5610,
+      "vertices": 16830
+    },
+    {
+      "group": "extra_016",
+      "obj": "extra_016.obj",
+      "material": "extra_016",
+      "source_material": "/World/RetainedBay/UpgradeStock/Item0000/Model/Looks/storage_box_aqdbdu_base_link",
+      "section": "upgrade_stock",
+      "rgba": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "texture": "extra_tex_016",
+      "triangles": 1756,
+      "vertices": 5268
+    },
+    {
+      "group": "extra_017",
+      "obj": "extra_017.obj",
+      "material": "extra_017",
+      "source_material": "/World/RetainedBay/UpgradeStock/Item0001/Model/Looks/storage_box_aqdbdu_base_link",
+      "section": "upgrade_stock",
+      "rgba": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "texture": "extra_tex_016",
+      "triangles": 1756,
+      "vertices": 5268
+    },
+    {
+      "group": "extra_018",
+      "obj": "extra_018.obj",
+      "material": "extra_018",
+      "source_material": "/World/RetainedBay/UpgradeStock/Item0002/Model/Looks/storage_box_aqdbdu_base_link",
+      "section": "upgrade_stock",
+      "rgba": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "texture": "extra_tex_016",
+      "triangles": 1756,
+      "vertices": 5268
+    },
+    {
+      "group": "extra_019",
+      "obj": "extra_019.obj",
+      "material": "extra_019",
+      "source_material": "/World/RetainedBay/UpgradeStock/Item0003/Model/Looks/storage_box_eicujj_base_link",
+      "section": "upgrade_stock",
+      "rgba": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "texture": "extra_tex_017",
+      "triangles": 816,
+      "vertices": 2448
+    },
+    {
+      "group": "extra_020",
+      "obj": "extra_020.obj",
+      "material": "extra_020",
+      "source_material": "/World/RetainedBay/UpgradeStock/Item0004/Model/Looks/storage_box_eicujj_base_link",
+      "section": "upgrade_stock",
+      "rgba": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "texture": "extra_tex_017",
+      "triangles": 816,
+      "vertices": 2448
+    },
+    {
+      "group": "extra_021",
+      "obj": "extra_021.obj",
+      "material": "extra_021",
+      "source_material": "/World/RetainedBay/UpgradeStock/Item0005/Model/Looks/toolbox_rrmzvc_base_link",
+      "section": "upgrade_stock",
+      "rgba": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "texture": "extra_tex_013",
+      "triangles": 4668,
+      "vertices": 14004
+    },
+    {
+      "group": "extra_022",
+      "obj": "extra_022.obj",
+      "material": "extra_022",
+      "source_material": "/World/RetainedBay/VisualAccents/Item2/Model/Looks/screwdriver_irtslw_base_link",
+      "section": "accents",
+      "rgba": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "texture": "extra_tex_015",
+      "triangles": 5610,
+      "vertices": 16830
+    },
+    {
+      "group": "extra_023",
+      "obj": "extra_023.obj",
+      "material": "extra_023",
+      "source_material": "/World/RetainedBay/VisualAccents/Item3/Model/Looks/open_end_wrench_klnawb_base_link",
+      "section": "accents",
+      "rgba": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "texture": "extra_tex_018",
+      "triangles": 13852,
+      "vertices": 41556
+    }
+  ],
+  "textures": {
+    "extra_tex_000": {
+      "source": "textures/96957c982d6931941860cb25.png",
+      "file": "textures/extra_tex_000.png",
+      "size": [
+        512,
+        128
+      ]
+    },
+    "extra_tex_001": {
+      "source": "textures/447790828d4d1dc9e7b46c59.png",
+      "file": "textures/extra_tex_001.png",
+      "size": [
+        512,
+        128
+      ]
+    },
+    "extra_tex_002": {
+      "source": "textures/be854ca13dca81d4ac34f246.png",
+      "file": "textures/extra_tex_002.png",
+      "size": [
+        512,
+        128
+      ]
+    },
+    "extra_tex_003": {
+      "source": "textures/cdcb5b9108b11884a4e1e081.png",
+      "file": "textures/extra_tex_003.png",
+      "size": [
+        512,
+        128
+      ]
+    },
+    "extra_tex_004": {
+      "source": "textures/5469cc0ca5a6549d69aac713.png",
+      "file": "textures/extra_tex_004.png",
+      "size": [
+        512,
+        128
+      ]
+    },
+    "extra_tex_005": {
+      "source": "textures/9378edd2e5b6a86042f2578c.png",
+      "file": "textures/extra_tex_005.png",
+      "size": [
+        512,
+        128
+      ]
+    },
+    "extra_tex_006": {
+      "source": "textures/e2784b32aa369ee4749c2af6.png",
+      "file": "textures/extra_tex_006.png",
+      "size": [
+        512,
+        128
+      ]
+    },
+    "extra_tex_007": {
+      "source": "textures/ab2eb9493364b48d2330b1d2.png",
+      "file": "textures/extra_tex_007.png",
+      "size": [
+        512,
+        128
+      ]
+    },
+    "extra_tex_008": {
+      "source": "textures/001eb71b3e9d3278d8b64ae2.png",
+      "file": "textures/extra_tex_008.png",
+      "size": [
+        512,
+        128
+      ]
+    },
+    "extra_tex_009": {
+      "source": "textures/48182ab274d56094b0935d32.png",
+      "file": "textures/extra_tex_009.png",
+      "size": [
+        512,
+        128
+      ]
+    },
+    "extra_tex_010": {
+      "source": "textures/731e5e07e1a43ce26a1392f7.png",
+      "file": "textures/extra_tex_010.png",
+      "size": [
+        512,
+        128
+      ]
+    },
+    "extra_tex_011": {
+      "source": "textures/37b56f94858aca6904c7a077.png",
+      "file": "textures/extra_tex_011.png",
+      "size": [
+        512,
+        128
+      ]
+    },
+    "extra_tex_012": {
+      "source": "textures/4792b5b041ff572ef6d085a8.png",
+      "file": "textures/extra_tex_012.png",
+      "size": [
+        512,
+        128
+      ]
+    },
+    "extra_tex_013": {
+      "source": "textures/f10dbdfe0d577bbf8cef8347.png",
+      "file": "textures/extra_tex_013.png",
+      "size": [
+        512,
+        512
+      ]
+    },
+    "extra_tex_014": {
+      "source": "textures/9b6aca4abf1bea994f7c64c2.png",
+      "file": "textures/extra_tex_014.png",
+      "size": [
+        512,
+        512
+      ]
+    },
+    "extra_tex_015": {
+      "source": "textures/47a80559fa63f9ec29d310d7.png",
+      "file": "textures/extra_tex_015.png",
+      "size": [
+        512,
+        512
+      ]
+    },
+    "extra_tex_016": {
+      "source": "textures/5fb4372561e8e62599129ac7.png",
+      "file": "textures/extra_tex_016.png",
+      "size": [
+        512,
+        512
+      ]
+    },
+    "extra_tex_017": {
+      "source": "textures/19e83699e48c67aa8e8a2355.png",
+      "file": "textures/extra_tex_017.png",
+      "size": [
+        512,
+        512
+      ]
+    },
+    "extra_tex_018": {
+      "source": "textures/8425c89b1eecdd60c2ea6047.png",
+      "file": "textures/extra_tex_018.png",
+      "size": [
+        512,
+        512
+      ]
+    }
+  }
+}

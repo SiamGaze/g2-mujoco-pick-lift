@@ -1,0 +1,74 @@
+<mujoco model="factory_room">
+  <compiler angle="radian"/>
+
+  <visual>
+    <global offwidth="1280" offheight="960"/>
+    <headlight ambient="0.38 0.38 0.38" diffuse="0.55 0.55 0.55" specular="0.05 0.05 0.05"/>
+  </visual>
+
+  <asset>
+    <texture name="skybox" type="skybox" builtin="gradient"
+             rgb1="0.55 0.62 0.72" rgb2="0.30 0.35 0.40" width="512" height="3072"/>
+    <texture name="room_concrete_tex" type="2d" file="textures/room_concrete.png"/>
+    <texture name="room_ceiling_tex" type="2d" file="textures/room_ceiling.png"/>
+
+    <material name="room_concrete" texture="room_concrete_tex" texrepeat="1 1" specular="0.08" shininess="0.1"/>
+    <material name="room_ceiling" texture="room_ceiling_tex" texrepeat="1 1" specular="0.03" shininess="0.05"/>
+    <material name="room_wood" rgba="0.32 0.4 0.43 1" specular="0.1" shininess="0.1"/>
+    <material name="room_metal" rgba="0.45 0.5 0.52 1" specular="0.35" shininess="0.3"/>
+    <material name="room_steel" rgba="0.54 0.58 0.61 1" specular="0.4" shininess="0.35"/>
+    <material name="room_worktop" rgba="0.43 0.46 0.48 1" specular="0.15" shininess="0.15"/>
+    <material name="room_red" rgba="0.58 0.13 0.12 1" specular="0.15" shininess="0.15"/>
+    <material name="room_white" rgba="0.81 0.84 0.85 1" specular="0.1" shininess="0.1"/>
+    <material name="room_window_frame" rgba="0.15 0.18 0.19 1" specular="0.35" shininess="0.35"/>
+    <material name="room_window_glass" rgba="0.92 0.97 1 0.035" specular="0.1" shininess="0.05"/>
+
+    <mesh name="room_shell" file="room_shell.obj"/>
+    <mesh name="room_ceiling" file="room_ceiling.obj"/>
+    <mesh name="layout_wood" file="layout_wood.obj"/>
+    <mesh name="layout_metal" file="layout_metal.obj"/>
+    <mesh name="layout_steel" file="layout_steel.obj"/>
+    <mesh name="layout_worktop" file="layout_worktop.obj"/>
+    <mesh name="layout_red" file="layout_red.obj"/>
+    <mesh name="layout_white" file="layout_white.obj"/>
+    <mesh name="window_frame" file="window_frame.obj"/>
+    <mesh name="window_glass" file="window_glass.obj" inertia="shell"/>
+  </asset>
+
+  <worldbody>
+    <light name="room_key" type="directional" dir="-0.30 0.20 -1.0"
+           diffuse="0.70 0.70 0.70" specular="0.20 0.20 0.20" castshadow="false"/>
+    <light name="room_fill" type="directional" dir="0.50 -0.20 -0.80"
+           diffuse="0.25 0.25 0.28" specular="0 0 0" castshadow="false"/>
+    <light name="room_center" type="point" pos="0 0 2.4"
+           diffuse="0.40 0.40 0.40" specular="0.10 0.10 0.10" castshadow="false"/>
+
+    <camera name="preview" pos="0 -3.15 1.75" xyaxes="1 0 0 0 0.221059 0.975260" fovy="65"/>
+
+    <body name="factory_room" pos="0 0 0">
+      <geom name="room_shell" type="mesh" mesh="room_shell" material="room_concrete"
+            contype="0" conaffinity="0" group="1"/>
+      <geom name="room_ceiling" type="mesh" mesh="room_ceiling" material="room_ceiling"
+            contype="0" conaffinity="0" group="1"/>
+      <geom name="layout_wood" type="mesh" mesh="layout_wood" material="room_wood"
+            contype="0" conaffinity="0" group="1"/>
+      <geom name="layout_metal" type="mesh" mesh="layout_metal" material="room_metal"
+            contype="0" conaffinity="0" group="1"/>
+      <geom name="layout_steel" type="mesh" mesh="layout_steel" material="room_steel"
+            contype="0" conaffinity="0" group="1"/>
+      <geom name="layout_worktop" type="mesh" mesh="layout_worktop" material="room_worktop"
+            contype="0" conaffinity="0" group="1"/>
+      <geom name="layout_red" type="mesh" mesh="layout_red" material="room_red"
+            contype="0" conaffinity="0" group="1"/>
+      <geom name="layout_white" type="mesh" mesh="layout_white" material="room_white"
+            contype="0" conaffinity="0" group="1"/>
+      <geom name="window_frame" type="mesh" mesh="window_frame" material="room_window_frame"
+            contype="0" conaffinity="0" group="1"/>
+      <geom name="window_glass" type="mesh" mesh="window_glass" material="room_window_glass"
+            contype="0" conaffinity="0" group="1"/>
+      <!-- Physics floor: the visual floor is part of room_shell; this box is hidden. -->
+      <geom name="room_floor_collision" type="box" size="4.0 3.5 0.04" pos="0 0 -0.04"
+            contype="2" conaffinity="3" group="3" rgba="0.5 0.5 0.5 1"/>
+    </body>
+  </worldbody>
+</mujoco>

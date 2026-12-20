@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "g2-mujoco-pick-lift"
+version = "0.1.0"
+description = "AgiBot G2 pick-and-place in MuJoCo with RGB camera views and an ESEnv-2k factory-room variant"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+license = { file = "LICENSE" }
+authors = [{ name = "wuguanghui" }]
+dependencies = [
+  "mujoco==4.2.0",
+  "numpy==2.5.5",
+  "scipy==1.18.1",
+  "imageio==2.38.2",
+  "imageio-ffmpeg==0.8.2",
+  "pillow==13.0.0",
+]
+
+[project.optional-dependencies]
+build = [
+  "xacro==2.2.0",
+  "trimesh==5.2.5",
+  "pycollada==0.9.3",
+]
+extract = ["usd-core==26.11"]
+
+[project.scripts]
+g2-pick-lift = "tasks.pick_lift:main"
+
+[project.urls]
+Repository = "https://github.com/SiamGaze/g2-mujoco-pick-lift"
+
+[tool.setuptools.packages.find]
+include = ["g2task*", "tasks*"]

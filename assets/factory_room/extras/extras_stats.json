@@ -1,0 +1,157 @@
+{
+  "sections": [
+    "/World/RetainedBay/RichnessPreview",
+    "/World/RetainedBay/VisualAccents",
+    "/World/RetainedBay/UpgradeStock",
+    "/World/RetainedBay/Labels"
+  ],
+  "source": "08_factory_v06.usdz",
+  "license": "ESEnv-2k: To be announced",
+  "groups": {
+    "extra_000": {
+      "section": "labels",
+      "triangles": 2,
+      "gprims": 1,
+      "vertices": 6
+    },
+    "extra_001": {
+      "section": "labels",
+      "triangles": 2,
+      "gprims": 1,
+      "vertices": 6
+    },
+    "extra_002": {
+      "section": "labels",
+      "triangles": 2,
+      "gprims": 1,
+      "vertices": 6
+    },
+    "extra_003": {
+      "section": "labels",
+      "triangles": 2,
+      "gprims": 1,
+      "vertices": 6
+    },
+    "extra_004": {
+      "section": "labels",
+      "triangles": 2,
+      "gprims": 1,
+      "vertices": 6
+    },
+    "extra_005": {
+      "section": "labels",
+      "triangles": 2,
+      "gprims": 1,
+      "vertices": 6
+    },
+    "extra_006": {
+      "section": "labels",
+      "triangles": 2,
+      "gprims": 1,
+      "vertices": 6
+    },
+    "extra_007": {
+      "section": "labels",
+      "triangles": 2,
+      "gprims": 1,
+      "vertices": 6
+    },
+    "extra_008": {
+      "section": "labels",
+      "triangles": 2,
+      "gprims": 1,
+      "vertices": 6
+    },
+    "extra_009": {
+      "section": "labels",
+      "triangles": 2,
+      "gprims": 1,
+      "vertices": 6
+    },
+    "extra_010": {
+      "section": "labels",
+      "triangles": 2,
+      "gprims": 1,
+      "vertices": 6
+    },
+    "extra_011": {
+      "section": "labels",
+      "triangles": 2,
+      "gprims": 1,
+      "vertices": 6
+    },
+    "extra_012": {
+      "section": "labels",
+      "triangles": 2,
+      "gprims": 1,
+      "vertices": 6
+    },
+    "extra_013": {
+      "section": "richness",
+      "triangles": 4668,
+      "gprims": 1,
+      "vertices": 14004
+    },
+    "extra_014": {
+      "section": "richness",
+      "triangles": 7836,
+      "gprims": 1,
+      "vertices": 23508
+    },
+    "extra_015": {
+      "section": "richness",
+      "triangles": 5610,
+      "gprims": 1,
+      "vertices": 16830
+    },
+    "extra_016": {
+      "section": "upgrade_stock",
+      "triangles": 1756,
+      "gprims": 1,
+      "vertices": 5268
+    },
+    "extra_017": {
+      "section": "upgrade_stock",
+      "triangles": 1756,
+      "gprims": 1,
+      "vertices": 5268
+    },
+    "extra_018": {
+      "section": "upgrade_stock",
+      "triangles": 1756,
+      "gprims": 1,
+      "vertices": 5268
+    },
+    "extra_019": {
+      "section": "upgrade_stock",
+      "triangles": 816,
+      "gprims": 1,
+      "vertices": 2448
+    },
+    "extra_020": {
+      "section": "upgrade_stock",
+      "triangles": 816,
+      "gprims": 1,
+      "vertices": 2448
+    },
+    "extra_021": {
+      "section": "upgrade_stock",
+      "triangles": 4668,
+      "gprims": 1,
+      "vertices": 14004
+    },
+    "extra_022": {
+      "section": "accents",
+      "triangles": 5610,
+      "gprims": 1,
+      "vertices": 16830
+    },
+    "extra_023": {
+      "section": "accents",
+      "triangles": 13852,
+      "gprims": 1,
+      "vertices": 41556
+    }
+  },
+  "textures": {}
+}
